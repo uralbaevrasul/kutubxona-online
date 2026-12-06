@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="Badiiy adabiyot muqovasi">
+  <rect width="300" height="420" rx="8" fill="#1f3a34"/>
+  <rect x="18" y="18" width="264" height="384" rx="4" fill="none" stroke="#d9a441" stroke-width="3"/>
+  <circle cx="150" cy="170" r="62" fill="none" stroke="#d9a441" stroke-width="4"/>
+  <path d="M110 180c14-8 28-8 40 2 12-10 26-10 40-2v40c-14-8-28-8-40 2-12-10-26-10-40-2z" fill="#f4ead5"/>
+  <rect x="70" y="290" width="160" height="10" fill="#f4ead5"/>
+  <rect x="95" y="314" width="110" height="8" fill="#7ea58f"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kutubxona logotipi">
+  <rect width="64" height="64" rx="14" fill="#1f3a34"/>
+  <path d="M10 18c8-3 16-2 22 3v27c-6-5-14-6-22-3z" fill="#f4ead5"/>
+  <path d="M54 18c-8-3-16-2-22 3v27c6-5 14-6 22-3z" fill="#d9a441"/>
+  <path d="M32 21v27" stroke="#1f3a34" stroke-width="2"/>
+  <path d="M15 25c4-1 8-1 12 1M15 31c4-1 8-1 12 1M15 37c4-1 8-1 12 1" stroke="#1f3a34" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>

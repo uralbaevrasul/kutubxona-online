@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="Tarixiy adabiyot muqovasi">
+  <rect width="300" height="420" rx="8" fill="#d9a441"/>
+  <rect x="18" y="18" width="264" height="384" rx="4" fill="none" stroke="#1f3a34" stroke-width="3"/>
+  <path d="M90 230V140l60-40 60 40v90z" fill="#1f3a34"/>
+  <rect x="112" y="170" width="20" height="60" fill="#d9a441"/>
+  <rect x="168" y="170" width="20" height="60" fill="#d9a441"/>
+  <rect x="75" y="230" width="150" height="14" fill="#1f3a34"/>
+  <rect x="70" y="290" width="160" height="10" fill="#1f3a34"/>
+  <rect x="95" y="314" width="110" height="8" fill="#b5523b"/>
+</svg>

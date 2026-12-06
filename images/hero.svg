@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kitob javonlari">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b4a42"/>
+      <stop offset="1" stop-color="#1f3a34"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <g fill="#173029">
+    <rect x="0" y="160" width="1200" height="14"/>
+    <rect x="0" y="330" width="1200" height="14"/>
+    <rect x="0" y="500" width="1200" height="20"/>
+  </g>
+  <g>
+    <!-- shelf 1 -->
+    <rect x="40" y="70" width="34" height="90" fill="#d9a441"/>
+    <rect x="78" y="85" width="28" height="75" fill="#f4ead5"/>
+    <rect x="110" y="60" width="38" height="100" fill="#b5523b"/>
+    <rect x="152" y="90" width="30" height="70" fill="#7ea58f"/>
+    <rect x="186" y="75" width="36" height="85" fill="#f4ead5"/>
+    <rect x="226" y="55" width="32" height="105" fill="#d9a441"/>
+    <rect x="262" y="88" width="30" height="72" fill="#4e7d6e"/>
+    <rect x="800" y="65" width="36" height="95" fill="#b5523b"/>
+    <rect x="840" y="80" width="30" height="80" fill="#f4ead5"/>
+    <rect x="874" y="58" width="34" height="102" fill="#7ea58f"/>
+    <rect x="912" y="92" width="28" height="68" fill="#d9a441"/>
+    <rect x="944" y="72" width="38" height="88" fill="#4e7d6e"/>
+    <rect x="986" y="60" width="32" height="100" fill="#f4ead5"/>
+    <rect x="1022" y="84" width="34" height="76" fill="#b5523b"/>
+    <rect x="1060" y="68" width="30" height="92" fill="#d9a441"/>
+    <!-- shelf 2 -->
+    <rect x="60" y="245" width="36" height="85" fill="#7ea58f"/>
+    <rect x="100" y="228" width="32" height="102" fill="#f4ead5"/>
+    <rect x="136" y="250" width="30" height="80" fill="#b5523b"/>
+    <rect x="170" y="235" width="38" height="95" fill="#d9a441"/>
+    <rect x="212" y="255" width="28" height="75" fill="#4e7d6e"/>
+    <rect x="820" y="240" width="34" height="90" fill="#d9a441"/>
+    <rect x="858" y="225" width="30" height="105" fill="#7ea58f"/>
+    <rect x="892" y="250" width="36" height="80" fill="#f4ead5"/>
+    <rect x="932" y="232" width="32" height="98" fill="#b5523b"/>
+    <rect x="968" y="248" width="30" height="82" fill="#4e7d6e"/>
+    <rect x="1002" y="228" width="38" height="102" fill="#d9a441"/>
+    <!-- shelf 3 -->
+    <rect x="50" y="420" width="38" height="80" fill="#f4ead5"/>
+    <rect x="92" y="405" width="30" height="95" fill="#d9a441"/>
+    <rect x="126" y="428" width="34" height="72" fill="#b5523b"/>
+    <rect x="164" y="412" width="32" height="88" fill="#7ea58f"/>
+    <rect x="830" y="410" width="34" height="90" fill="#4e7d6e"/>
+    <rect x="868" y="425" width="30" height="75" fill="#f4ead5"/>
+    <rect x="902" y="402" width="38" height="98" fill="#d9a441"/>
+    <rect x="944" y="420" width="32" height="80" fill="#b5523b"/>
+    <rect x="980" y="408" width="30" height="92" fill="#7ea58f"/>
+  </g>
+</svg>

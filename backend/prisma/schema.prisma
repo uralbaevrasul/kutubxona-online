@@ -1,0 +1,105 @@
+// * ✅ [TALAB 1] SQLite ma'lumotlar bazasini sozlash (provider = "sqlite", url = .env dagi DATABASE_URL)
+// * ✅ [TALAB 4] Prisma ORM: ma'lumotlar modeli shu faylda tavsiflanadi
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// * ✅ [TALAB 2] Jadval 1: users — foydalanuvchilar (PK: id, email UNIQUE, role: USER | LIBRARIAN | ADMIN)
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String // bcrypt bilan xeshlangan parol (TALAB 9)
+  role      String   @default("USER")
+  createdAt DateTime @default(now())
+
+  loans     Loan[]
+  reviews   Review[]
+
+  @@map("users")
+}
+
+// * ✅ [TALAB 2] Jadval 2: authors — mualliflar
+model Author {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  country   String?
+  bio       String?
+  createdAt DateTime @default(now())
+
+  books     Book[] // 1 ta muallif — ko'p kitob (One-to-Many)
+
+  @@map("authors")
+}
+
+// * ✅ [TALAB 2] Jadval 3: categories — kitob janrlari / yo'nalishlari
+model Category {
+  id    Int    @id @default(autoincrement())
+  name  String @unique
+
+  books Book[] // 1 ta kategoriya — ko'p kitob (One-to-Many)
+
+  @@map("categories")
+}
+
+// * ✅ [TALAB 2] Jadval 4: books — kitoblar (FK: authorId -> authors.id, categoryId -> categories.id)
+model Book {
+  id          Int      @id @default(autoincrement())
+  title       String
+  isbn        String   @unique
+  description String?
+  year        Int
+  pages       Int
+  language    String   @default("Uzbek")
+  totalCopies Int      @default(1)
+  available   Int      @default(1)
+  createdAt   DateTime @default(now())
+
+  authorId    Int
+  author      Author   @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  categoryId  Int
+  category    Category @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+
+  loans       Loan[]
+  reviews     Review[]
+
+  @@index([title])
+  @@map("books")
+}
+
+// * ✅ [TALAB 2] Jadval 5: loans — kitob olish (ijara) yozuvlari. User va Book o'rtasida Many-to-Many bog'lanishni ta'minlaydi
+model Loan {
+  id         Int       @id @default(autoincrement())
+  borrowedAt DateTime  @default(now())
+  dueDate    DateTime
+  returnedAt DateTime?
+
+  userId     Int
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bookId     Int
+  book       Book      @relation(fields: [bookId], references: [id], onDelete: Cascade)
+
+  @@map("loans")
+}
+
+// * ✅ [TALAB 2] Jadval 6: reviews — kitobga sharhlar (reyting 1..5), bir foydalanuvchi bir kitobga bitta sharh
+model Review {
+  id        Int      @id @default(autoincrement())
+  rating    Int
+  comment   String?
+  createdAt DateTime @default(now())
+
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bookId    Int
+  book      Book     @relation(fields: [bookId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, bookId])
+  @@map("reviews")
+}

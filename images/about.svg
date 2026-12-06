@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Ochiq kitob va o'quvchi stoli">
+  <rect width="600" height="400" fill="#f4ead5"/>
+  <circle cx="470" cy="90" r="46" fill="#d9a441" opacity=".85"/>
+  <rect x="0" y="300" width="600" height="100" fill="#8a5a3c"/>
+  <rect x="0" y="292" width="600" height="14" fill="#a06b48"/>
+  <path d="M120 290c60-26 120-22 180 10 60-32 120-36 180-10v-120c-60-26-120-22-180 10-60-32-120-36-180-10z" fill="#fffaf0" stroke="#1f3a34" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M300 180v120" stroke="#1f3a34" stroke-width="4"/>
+  <g stroke="#1f3a34" stroke-width="3" stroke-linecap="round" opacity=".55">
+    <path d="M150 205c40-12 80-8 120 8M150 230c40-12 80-8 120 8M150 255c40-12 80-8 120 8"/>
+    <path d="M330 213c40-16 80-20 120-8M330 238c40-16 80-20 120-8M330 263c40-16 80-20 120-8"/>
+  </g>
+  <rect x="60" y="240" width="46" height="52" fill="#1f3a34"/>
+  <rect x="68" y="252" width="30" height="6" fill="#f4ead5"/>
+  <rect x="500" y="250" width="40" height="42" fill="#b5523b"/>
+  <rect x="506" y="260" width="28" height="5" fill="#f4ead5"/>
+</svg>

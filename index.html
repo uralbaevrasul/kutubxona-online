@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kutubxona veb-tizimi: kitoblar katalogi, a'zolik va kitob band qilish.">
+  <meta name="color-scheme" content="light dark">
+  <title>Kutubxona — Elektron kutubxona tizimi</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Mavzu (tema) sahifa chizilishidan oldin o'rnatiladi — "miltillash" bo'lmaydi -->
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#asosiy">Asosiy mazmunga o'tish</a>
+
+  <!-- HEADER: logotip + tizim nomi + navigatsiya + boshqaruv tugmalari -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#bosh-sahifa">
+        <img src="images/logo.svg" alt="Kutubxona logotipi" width="48" height="48">
+        <span class="brand-name">KUTUBXONA</span>
+      </a>
+
+      <div class="header-tools">
+        <!-- Yorug' / Qorong'i rejim tugmasi -->
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Qorong'i rejimga o'tish" title="Qorong'i rejimga o'tish">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M5.3 18.7l1.9-1.9M16.8 7.2l1.9-1.9"/></svg>
+        </button>
+
+        <!-- Mobil menyu tugmasi -->
+        <button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="main-nav">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+
+      <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
+        <ul>
+          <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+          <li><a href="#katalog">Kitoblar katalogi</a></li>
+          <li><a href="#malumot">Ma'lumotlar</a></li>
+          <li><a href="#jadval">Jadval</a></li>
+          <li><a href="#aloqa">A'zo bo'lish</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- Sahifa aylantirilganda to'lib boruvchi chiziq -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- MAIN: asosiy kontent -->
+  <main id="asosiy">
+
+    <!-- Hero -->
+    <section id="bosh-sahifa" class="hero">
+      <img class="hero-img" src="images/hero.svg" alt="Kitob javonlari">
+      <div class="hero-overlay">
+        <h1>Bilim — kitoblar bilan boshlanadi</h1>
+        <p>Elektron kutubxona tizimi orqali kitoblarni qidiring, band qiling va o'qing.</p>
+        <a class="btn" href="#katalog">Katalogni ko'rish</a>
+      </div>
+    </section>
+
+    <!-- Katalog -->
+    <section id="katalog" class="section container">
+      <h2>Kitoblar katalogi</h2>
+      <p class="section-hint">Yo'nalishni bosing — jadvalda shu yo'nalishdagi kitoblar ko'rsatiladi.</p>
+      <div class="cards">
+        <article class="card" data-category="Badiiy">
+          <img src="images/book1.svg" alt="Badiiy adabiyot">
+          <div class="card-body">
+            <h3>Badiiy adabiyot</h3>
+            <p>Roman, qissa, hikoya va she'riy to'plamlar.</p>
+          </div>
+        </article>
+        <article class="card" data-category="Ilmiy">
+          <img src="images/book2.svg" alt="Ilmiy adabiyot">
+          <div class="card-body">
+            <h3>Ilmiy adabiyot</h3>
+            <p>Fizika, matematika, informatika va boshqa fanlar bo'yicha kitoblar.</p>
+          </div>
+        </article>
+        <article class="card" data-category="Tarixiy">
+          <img src="images/book3.svg" alt="Tarixiy adabiyot">
+          <div class="card-body">
+            <h3>Tarixiy adabiyot</h3>
+            <p>Jahon va O'zbekiston tarixiga oid manbalar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ma'lumotlar -->
+    <section id="malumot" class="section alt">
+      <div class="container about">
+        <img src="images/about.svg" alt="Ochiq kitob va o'quvchi stoli">
+        <div>
+          <h2>Tizim haqida</h2>
+          <p>«Kutubxona» tizimi kutubxona xodimlari va o'quvchilar uchun mo'ljallangan. Unda quyidagi imkoniyatlar mavjud:</p>
+          <ul class="checks">
+            <li>Kitoblar katalogini ko'rish va qidirish</li>
+            <li>Kitobni onlayn band qilish</li>
+            <li>O'quvchilarni ro'yxatga olish</li>
+            <li>Berilgan va qaytarilgan kitoblar hisobi</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Jadval -->
+    <section id="jadval" class="section container">
+      <h2>Mavjud kitoblar ro'yxati</h2>
+
+      <!-- Qidiruv va filtr paneli -->
+      <div class="toolbar">
+        <label class="sr-only" for="search">Kitob yoki muallif bo'yicha qidirish</label>
+        <input type="search" id="search" placeholder="Kitob yoki muallifni qidiring…" autocomplete="off">
+
+        <label class="sr-only" for="filter-cat">Yo'nalish</label>
+        <select id="filter-cat">
+          <option value="">Barcha yo'nalishlar</option>
+          <option>Badiiy</option>
+          <option>Ilmiy</option>
+          <option>Tarixiy</option>
+        </select>
+
+        <label class="sr-only" for="filter-status">Holati</label>
+        <select id="filter-status">
+          <option value="">Barcha holatlar</option>
+          <option>Mavjud</option>
+          <option>Berilgan</option>
+        </select>
+
+        <button type="button" class="btn btn-ghost" id="reset-filters">Tozalash</button>
+      </div>
+      <p class="result-info" id="result-info" role="status" aria-live="polite"></p>
+
+      <div class="table-wrap">
+        <table id="books-table">
+          <caption>Kutubxona fondidagi kitoblardan namuna</caption>
+          <thead>
+            <tr>
+              <th scope="col">№</th>
+              <th scope="col">Kitob nomi</th>
+              <th scope="col">Muallif</th>
+              <th scope="col">Yo'nalish</th>
+              <th scope="col">Holati</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>O'tkan kunlar</td><td>Abdulla Qodiriy</td><td>Badiiy</td><td><span class="tag ok">Mavjud</span></td></tr>
+            <tr><td>2</td><td>Mehrobdan chayon</td><td>Abdulla Qodiriy</td><td>Badiiy</td><td><span class="tag no">Berilgan</span></td></tr>
+            <tr><td>3</td><td>Algoritmlar asoslari</td><td>T. Kormen</td><td>Ilmiy</td><td><span class="tag ok">Mavjud</span></td></tr>
+            <tr><td>4</td><td>Boburnoma</td><td>Zahiriddin Bobur</td><td>Tarixiy</td><td><span class="tag ok">Mavjud</span></td></tr>
+            <tr><td>5</td><td>Yulduzli tunlar</td><td>Pirimqul Qodirov</td><td>Tarixiy</td><td><span class="tag no">Berilgan</span></td></tr>
+            <tr><td>6</td><td>Kitobi Qutadg'u bilig</td><td>Yusuf Xos Hojib</td><td>Tarixiy</td><td><span class="tag ok">Mavjud</span></td></tr>
+            <tr><td>7</td><td>Fizika kursi</td><td>I. Savelyev</td><td>Ilmiy</td><td><span class="tag no">Berilgan</span></td></tr>
+            <tr><td>8</td><td>Sariq devni minib</td><td>Xudoyberdi To'xtaboyev</td><td>Badiiy</td><td><span class="tag ok">Mavjud</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Forma -->
+    <section id="aloqa" class="section alt">
+      <div class="container narrow">
+        <h2>Kutubxonaga a'zo bo'lish</h2>
+        <form class="form" id="member-form" action="#" method="post" novalidate>
+          <label for="fio">F.I.SH.</label>
+          <input type="text" id="fio" name="fio" placeholder="Ismingizni kiriting" autocomplete="name" required minlength="5">
+          <small class="error" data-for="fio"></small>
+
+          <label for="email">Elektron pochta</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" autocomplete="email" required>
+          <small class="error" data-for="email"></small>
+
+          <label for="tel">Telefon raqami</label>
+          <input type="tel" id="tel" name="tel" placeholder="+998 90 123 45 67" autocomplete="tel" inputmode="tel">
+          <small class="error" data-for="tel"></small>
+
+          <label for="yonalish">Sevimli yo'nalish</label>
+          <select id="yonalish" name="yonalish">
+            <option>Badiiy adabiyot</option>
+            <option>Ilmiy adabiyot</option>
+            <option>Tarixiy adabiyot</option>
+          </select>
+
+          <button type="submit" class="btn">Ro'yxatdan o'tish</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kutubxona veb-tizimi. Muallif: <strong>Familiya Ism Sharif</strong> — 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
